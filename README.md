@@ -96,7 +96,7 @@ This framework was engineered to provide a self-contained, zero-dependency diagn
 ```text
  MEGA-DATA ADVANCED FORENSIC SYSTEM REPORT | OPERATIONAL 100% 
 ======================================================================
-[+] Enforced by Islam Botaba (isl_ambt) | Oued Sly Command Station 🥷
+[+]  Oued Sly Command Station 🥷
 ----------------------------------------------------------------------
 
 [1. ADVANCED CPU HARDWARE INFO] 
